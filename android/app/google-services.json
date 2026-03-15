@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "527768532790",
+    "project_id": "enginotesapp",
+    "storage_bucket": "enginotesapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:527768532790:android:b75a19d105b6998edee597",
+        "android_client_info": {
+          "package_name": "com.aalok.enginotes"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "527768532790-vvl6cuuq32s18c3l4nen54oig2qtg1cd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aalok.enginotes",
+            "certificate_hash": "6c4df5993faaf609eff183fdac648812df0c3bb0"
+          }
+        },
+        {
+          "client_id": "527768532790-eedevsso0em27b3m81ciighhts8s9k1o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWFGtNXjB0_nMwTnE6RtdkoFB5pEIOJsQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "527768532790-eedevsso0em27b3m81ciighhts8s9k1o.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

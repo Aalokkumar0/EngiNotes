@@ -1,0 +1,47 @@
+Analyzing EngiNotes...                                          
+
+   info • Don't invoke 'print' in production code • lib/core/json_helper.dart:24:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/core/json_helper.dart:35:7 • avoid_print
+warning • The value of the field '_isLoading' isn't used • lib/screens/academic_web_view_screen.dart:21:8 • unused_field
+   info • Unnecessary 'const' keyword • lib/screens/calculator_screen.dart:754:11 • unnecessary_const
+warning • Unused import: 'package:url_launcher/url_launcher.dart' • lib/screens/dashboard_screen.dart:4:8 • unused_import
+warning • Unused import: '../widgets/department_card.dart' • lib/screens/dashboard_screen.dart:5:8 • unused_import
+warning • Unused import: 'semester_screen.dart' • lib/screens/dashboard_screen.dart:8:8 • unused_import
+warning • The declaration '_footerLinkText' isn't referenced • lib/screens/dashboard_screen.dart:1036:10 • unused_element
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/department_screen.dart:68:95 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/department_screen.dart:69:96 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/department_screen.dart:101:89 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/department_screen.dart:108:175 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/department_screen.dart:117:124 • deprecated_member_use
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/screens/login_screen.dart:228:25 • deprecated_member_use
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/screens/login_screen.dart:652:7 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/notification_screen.dart:48:54 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/notification_screen.dart:84:37 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/notification_screen.dart:86:56 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/notification_screen.dart:115:50 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/notification_screen.dart:144:41 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/notification_screen.dart:146:60 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/notification_screen.dart:149:45 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/notification_screen.dart:175:41 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/notification_screen.dart:177:60 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/notification_screen.dart:222:55 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/notification_screen.dart:226:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/notification_screen.dart:274:19 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/notification_screen.dart:275:19 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps • lib/screens/pdf_viewer_screen.dart:109:30 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/screens/profile_screen.dart:290:44 • use_build_context_synchronously
+warning • The value of the local variable 'winsA' isn't used • lib/screens/result_comparison_screen.dart:141:9 • unused_local_variable
+warning • The value of the local variable 'winsB' isn't used • lib/screens/result_comparison_screen.dart:142:9 • unused_local_variable
+warning • The value of the local variable 'winsA' isn't used • lib/screens/result_comparison_screen.dart:246:9 • unused_local_variable
+warning • The value of the local variable 'winsB' isn't used • lib/screens/result_comparison_screen.dart:247:9 • unused_local_variable
+   info • Statements in an if should be enclosed in a block • lib/screens/result_comparison_screen.dart:259:26 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/screens/result_comparison_screen.dart:260:31 • curly_braces_in_flow_control_structures
+warning • The value of the local variable 'nameB' isn't used • lib/screens/result_comparison_screen.dart:527:12 • unused_local_variable
+warning • The declaration '_launchURL' isn't referenced • lib/screens/subject_detail_screen.dart:265:16 • unused_element
+warning • Unused import: 'dart:io' • lib/screens/upload_notes_screen.dart:1:8 • unused_import
+warning • Unused import: '../widgets/glass_card.dart' • lib/screens/video_player_screen.dart:5:8 • unused_import
+   info • The import of 'dart:ui' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/screens/vtu_result_web_view_page.dart:10:8 • unnecessary_import
+   info • Don't use 'BuildContext's across async gaps • lib/screens/vtu_result_web_view_page.dart:307:30 • use_build_context_synchronously
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/glass_card.dart:21:35 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/glass_card.dart:24:43 • deprecated_member_use
+
